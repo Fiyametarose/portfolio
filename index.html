@@ -285,6 +285,37 @@
       font-size: 0.94rem;
     }
 
+    .model-results {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.55rem;
+      width: 100%;
+      margin: 0.15rem 0 0.8rem;
+    }
+
+    .model-results div {
+      border: 1px solid #cde7e0;
+      border-radius: 6px;
+      padding: 0.55rem 0.65rem;
+      background: #f4faf8;
+    }
+
+    .model-results dt {
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+
+    .model-results dd {
+      margin: 0;
+      color: var(--ink);
+      font-size: 1.05rem;
+      font-weight: 750;
+    }
+
+    .project .evidence-note {
+      font-size: 0.88rem;
+    }
+
     .project a {
       margin-top: auto;
       font-weight: 700;
@@ -359,6 +390,10 @@
 
       .profile-grid,
       .project-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .model-results {
         grid-template-columns: 1fr;
       }
 
@@ -456,21 +491,35 @@
       <div class="wrap">
         <div class="section-heading">
           <p class="eyebrow">Selected work</p>
-          <h2 id="projects-title">Methods, contributions, and boundaries</h2>
+          <h2 id="projects-title">Original project development &amp; methodology</h2>
           <p>
-            Project descriptions distinguish implemented workflows from
-            unverified data, weights, and performance claims.
+            Selected work highlights the systems and research methods I
+            developed, with evaluation results kept within their documented
+            scope.
           </p>
         </div>
         <div class="project-grid">
           <article class="project featured">
-            <p class="project-type">Featured · Collaborative agriculture AI</p>
+            <p class="project-type">Featured · Agriculture · Crop health</p>
             <h3>FarmSra AI</h3>
             <p>
-              A Django decision-support prototype combining crop-specific
-              MobileNetV2 image classifiers, weather context, multilingual
-              guidance, evidence-linked retrieval, and farmer-authorized expert
-              consultation. Model metadata scores are not field validation.
+              I developed a Django crop-health decision-support prototype
+              connecting crop-leaf assessment, case history, local weather,
+              multilingual guidance, evidence-linked retrieval, follow-up, and
+              farmer-authorized expert consultation. It integrates
+              MobileNetV2/Keras image classifiers for 224 × 224 RGB inputs.
+            </p>
+            <p class="contribution"><strong>Held-out accuracy documented in model-export metadata:</strong></p>
+            <dl class="model-results" aria-label="FarmSra model-export accuracy by crop">
+              <div><dt>Tomato · 10 classes</dt><dd>93.59%</dd></div>
+              <div><dt>Potato · 3 classes</dt><dd>98.15%</dd></div>
+              <div><dt>Maize · 4 classes</dt><dd>96.35%</dd></div>
+            </dl>
+            <p class="evidence-note">
+              These are repository-documented metadata values, not independently
+              reproduced here or field-performance evidence. Calibration,
+              disease severity, and treatment effectiveness are not established;
+              model weights are distributed separately.
             </p>
             <a href="https://github.com/Fiyametarose/FarmSra-AI">View existing repository ↗</a>
           </article>
@@ -479,14 +528,16 @@
             <p class="project-type">Public health · Classification &amp; forecasting</p>
             <h3>SENTINEL</h3>
             <p>
-              A FastAPI/PostgreSQL prototype with JWT roles, a 132-feature
-              Random-Forest inference adapter, optional Prophet baselines, and
-              illustrative threshold-based alerts.
+              I developed a county-oriented disease-surveillance prototype
+              connecting symptom classification across 44 disease classes
+              (132 symptom features) with monthly forecasting, outbreak alerts,
+              and resource-planning heuristics.
             </p>
             <p class="contribution">
-              <strong>My contribution:</strong> API authentication and
-              validation hardening, explicit model-availability behavior,
-              regression tests, and deployment documentation.
+              <strong>Method:</strong> FastAPI with PostgreSQL/SQLAlchemy, a
+              Random-Forest inference adapter, optional Prophet forecasts, and
+              illustrative rule-based alerts. Model artifacts and source data
+              are not included; no predictive-performance result is claimed.
             </p>
             <a href="https://github.com/Fiyametarose/SENTINEL-Outbreak-Prediction">View repository ↗</a>
           </article>
@@ -499,14 +550,17 @@
             <p class="project-type">Public health · Synthetic research prototype</p>
             <h3>MotherCare AI</h3>
             <p>
-              A FastAPI prototype using synthetic maternal-vitals inputs,
-              XGBoost/Random-Forest classification, SHAP-style explanations,
-              and optional local ChromaDB retrieval. Not for clinical use.
+              I developed a maternal-vitals research prototype and interface
+              using engineered features such as pulse pressure and mean
+              arterial pressure, plus optional local ChromaDB document
+              retrieval.
             </p>
             <p class="contribution">
-              <strong>My contribution:</strong> synthetic-only training and
-              held-out tests, no clinical threshold overrides or automatic
-              follow-up, and privacy-minimized opt-in notifications.
+              <strong>Method and scope:</strong> seeded synthetic examples,
+              stratified 80/20 evaluation, XGBoost with Random-Forest fallback,
+              and SHAP or feature-importance explanations. Generated target
+              tiers come from illustrative rules; results are synthetic-only
+              and not clinical evidence.
             </p>
             <a href="https://github.com/Fiyametarose/MotherCare-AI">View repository ↗</a>
           </article>
@@ -515,14 +569,16 @@
             <p class="project-type">NLP · English to Amharic</p>
             <h3>English–Amharic NMT</h3>
             <p>
-              A Hugging Face Marian fine-tuning scaffold with the `&gt;&gt;amh&lt;&lt;`
-              target prefix, deterministic source-grouped splits, and held-out
-              SacreBLEU evaluation.
+              I explored sequence-to-sequence translation with
+              Helsinki-NLP's Marian model and its `&gt;&gt;amh&lt;&lt;` target
+              prefix. The experiment scaffold uses deterministic
+              source-grouped splits, validation-loss checkpoint selection, and
+              held-out SacreBLEU evaluation.
             </p>
             <p class="contribution">
-              <strong>My contribution:</strong> reproducible training/evaluation
-              workflow, data provenance inputs, and split/prefix regression
-              tests. No corpus or unverified BLEU result is included.
+              The referenced corpus is unavailable and its license is
+              unverified, so no dataset, trained weights, or BLEU score is
+              presented.
             </p>
             <a href="https://github.com/Fiyametarose/English-Amharic-NMT">View repository ↗</a>
           </article>
@@ -531,14 +587,17 @@
             <p class="project-type">NLP · Voice interface</p>
             <h3>Voice Intent Assistant</h3>
             <p>
-              A source-only local Hugging Face/PyTorch intent-inference
-              example, using model-config labels and a local response map.
-              Google speech transcription is explicitly opt-in.
+              Developed in the context of my internship at <strong>Zemen
+              Bazar</strong>, this assistant connects speech input, a Hugging
+              Face intent classifier, local response mapping, and
+              text-to-speech.
             </p>
             <p class="contribution">
-              <strong>My contribution:</strong> separated source from restricted
-              model/data assets and added tests for class mapping and
-              transcription consent.
+              The public implementation uses model-configured class labels and
+              a local response CSV. Microphone transcription is explicitly
+              opt-in because it sends audio to Google's speech service; no
+              confidential internship material, model weights, or dataset are
+              published.
             </p>
             <a href="https://github.com/Fiyametarose/Voice-Intent-Assistant">View repository ↗</a>
           </article>
@@ -549,15 +608,27 @@
     <section class="research" id="research" aria-labelledby="research-title">
       <div class="wrap">
         <div class="section-heading">
-          <p class="eyebrow">Research acknowledgment</p>
-          <h2 id="research-title">Collaborative research</h2>
+          <p class="eyebrow">Collaborative research</p>
+          <h2 id="research-title">FarmBuddy · crop-yield research</h2>
         </div>
         <p class="acknowledgment">
-          My collaborative FarmBuddy research contribution was acknowledged in
-          the ACM ICDA 2025 paper
-          <strong><a href="https://doi.org/10.1145/3772726.3772853">“Quantifying Climate Change Effects on Crop Yield Using Machine Learning:
-          A Case Study with FarmBuddy”</a></strong>. This is acknowledgment
-          credit, not a claim of paper authorship.
+          My collaborative contribution was acknowledged in the ACM ICDA 2025
+          paper
+          <strong><a href="https://doi.org/10.1145/3772726.3772853">“Quantifying
+          Climate Change Effects on Crop Yield Using Machine Learning: A Case
+          Study with FarmBuddy”</a></strong>. This is acknowledgment credit,
+          not paper authorship. The
+          <a href="https://github.com/yanetniguse/agristreamlit">original
+          FarmBuddy repository</a> describes crop recommendations from soil and
+          environmental inputs. The cited publication concerns climate-aware
+          crop-yield prediction, a separate task; its repository README
+          describes OLS, Random Forest and XGBoost, climate-feature engineering,
+          and RMSE/MAE/R² evaluation. No numerical yield result is claimed here.
+        </p>
+        <p class="muted-copy">
+          Crop recommendation is multiclass classification; crop-yield
+          prediction is regression. These are distinct from FarmSra's
+          crop-disease image-classification results above.
         </p>
       </div>
     </section>
