@@ -243,6 +243,15 @@
       gap: 1rem;
     }
 
+    .project-group {
+      padding-block: clamp(3.5rem, 8vw, 5.5rem);
+    }
+
+    .project-group + .project-group {
+      border-top: 1px solid var(--line);
+      padding-top: clamp(3rem, 6vw, 4rem);
+    }
+
     .project {
       display: flex;
       flex-direction: column;
@@ -319,6 +328,17 @@
     .project a {
       margin-top: auto;
       font-weight: 700;
+    }
+
+    .project-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1rem;
+      margin-top: auto;
+    }
+
+    .project-links a {
+      margin-top: 0;
     }
 
     .project-preview {
@@ -416,7 +436,8 @@
       <a class="brand" href="#top">Fiyori Zemicheal Teklu<span>.</span></a>
       <nav aria-label="Main navigation">
         <a href="#about">About</a>
-        <a href="#projects">Projects</a>
+        <a href="#ai-projects">AI &amp; Research</a>
+        <a href="#software-projects">Software Engineering</a>
         <a href="#research">Research</a>
         <a href="https://github.com/Fiyametarose">GitHub</a>
       </nav>
@@ -438,7 +459,7 @@
           decision-support systems.
         </p>
         <div class="actions">
-          <a class="button" href="#projects">Explore selected work</a>
+          <a class="button" href="#ai-projects">Explore selected work</a>
           <a class="hero-link" href="https://github.com/Fiyametarose">GitHub profile ↗</a>
         </div>
       </div>
@@ -487,15 +508,14 @@
       </div>
     </section>
 
-    <section id="projects" aria-labelledby="projects-title">
+    <section id="ai-projects" class="project-group" aria-labelledby="ai-projects-title">
       <div class="wrap">
         <div class="section-heading">
           <p class="eyebrow">Selected work</p>
-          <h2 id="projects-title">Original project development &amp; methodology</h2>
+          <h2 id="ai-projects-title">AI &amp; Research Projects</h2>
           <p>
-            Selected work highlights the systems and research methods I
-            developed, with evaluation results kept within their documented
-            scope.
+            Applied machine learning, language technology, and collaborative
+            research, with methods and evaluation limits stated clearly.
           </p>
         </div>
         <div class="project-grid">
@@ -605,6 +625,61 @@
       </div>
     </section>
 
+    <section id="software-projects" class="project-group" aria-labelledby="software-projects-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Selected work</p>
+          <h2 id="software-projects-title">Software Engineering Projects</h2>
+          <p>Collaborative applications and an earlier frontend project.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project">
+            <p class="project-type">Collaborative · Currently under development</p>
+            <h3>Rose &amp; Roots Restaurant</h3>
+            <p>
+              A collaborative restaurant-management and self-ordering system,
+              currently under development.
+            </p>
+            <p class="contribution">
+              <strong>Technology:</strong> Java 21, JavaFX, Spring Boot,
+              PostgreSQL, REST APIs, Gradle, and Flyway.
+            </p>
+            <a href="https://github.com/Fiyametarose/rose-roots-restaurant">View repository ↗</a>
+          </article>
+
+          <article class="project">
+            <p class="project-type">Collaborative · Campus web application</p>
+            <h3>USIU Lost and Found</h3>
+            <p>
+              A campus lost-and-found application built with Flask and SQLite.
+            </p>
+            <p class="contribution">
+              <strong>My merged contributions:</strong> item reporting and
+              search, ownership claims, authentication, safe image uploads,
+              application integration, and testing.
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/Mkara-21/Usiu_LostAndFoundWebsite">Repository ↗</a>
+              <a href="https://github.com/Mkara-21/Usiu_LostAndFoundWebsite/pull/12">Merged PR #12 ↗</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <p class="project-type">Earlier project · Frontend development</p>
+            <h3>Recipe Website</h3>
+            <p>
+              An earlier frontend project featuring recipe pages, responsive
+              navigation, and chatbot integration.
+            </p>
+            <p class="contribution">
+              <strong>Technology:</strong> HTML, CSS, and JavaScript.
+            </p>
+            <a href="https://github.com/Fiyametarose/recipie_project">View repository ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="research" id="research" aria-labelledby="research-title">
       <div class="wrap">
         <div class="section-heading">
@@ -620,10 +695,14 @@
           not paper authorship. The
           <a href="https://github.com/yanetniguse/agristreamlit">original
           FarmBuddy repository</a> describes crop recommendations from soil and
-          environmental inputs. The cited publication concerns climate-aware
-          crop-yield prediction, a separate task; its repository README
-          describes OLS, Random Forest and XGBoost, climate-feature engineering,
-          and RMSE/MAE/R² evaluation. No numerical yield result is claimed here.
+          environmental inputs. The related earlier
+          <a href="https://github.com/yanetniguse/AgriGenius_org">AgriGenius
+          implementation</a> belongs to the same collaboration; these are
+          related implementations, not separate independent projects. The
+          cited publication concerns climate-aware crop-yield prediction, a
+          separate task; its repository README describes OLS, Random Forest and
+          XGBoost, climate-feature engineering, and RMSE/MAE/R² evaluation. No
+          numerical yield result is claimed here.
         </p>
         <p class="muted-copy">
           Crop recommendation is multiclass classification; crop-yield
