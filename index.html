@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Selected software, machine learning, and NLP projects by Fiyametarose.">
+  <meta name="description" content="Fiyori Zemicheal Teklu: software engineering, applied AI research, and selected projects.">
   <meta name="theme-color" content="#111827">
-  <title>Fiyametarose | Software &amp; AI Portfolio</title>
+  <title>Fiyori Zemicheal Teklu | Research &amp; Software Portfolio</title>
   <style>
     :root {
       color-scheme: light;
@@ -15,7 +15,7 @@
       --card: #ffffff;
       --line: #dce3ed;
       --accent: #087f72;
-      --accent-soft: #dff4ef;
+      --accent-light: #8fe6d1;
       --night: #111827;
       --max-width: 1080px;
     }
@@ -81,8 +81,7 @@
     .brand {
       color: #fff;
       font-weight: 750;
-      font-size: 1.08rem;
-      letter-spacing: 0.02em;
+      font-size: 1rem;
       text-decoration: none;
     }
 
@@ -92,6 +91,7 @@
 
     nav {
       display: flex;
+      flex-wrap: wrap;
       gap: 1.4rem;
     }
 
@@ -107,7 +107,7 @@
     }
 
     .hero {
-      padding-block: clamp(4rem, 11vw, 7.5rem);
+      padding-block: clamp(4rem, 10vw, 7rem);
       background:
         radial-gradient(ellipse at 85% 20%, rgb(94 224 195 / 14%), transparent 34%),
         var(--night);
@@ -116,7 +116,7 @@
 
     .eyebrow {
       margin: 0 0 1rem;
-      color: #8fe6d1;
+      color: var(--accent-light);
       font-size: 0.78rem;
       font-weight: 750;
       letter-spacing: 0.15em;
@@ -124,18 +124,25 @@
     }
 
     h1 {
-      max-width: 800px;
+      max-width: 900px;
       margin: 0;
       font-size: clamp(2.6rem, 7vw, 5rem);
       letter-spacing: -0.055em;
       line-height: 1.08;
     }
 
+    .credentials {
+      margin: 1.3rem 0 0;
+      color: #e2e8f0;
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      font-weight: 650;
+    }
+
     .hero-copy {
-      max-width: 650px;
-      margin: 1.4rem 0 2rem;
+      max-width: 700px;
+      margin: 1rem 0 2rem;
       color: #cbd5e1;
-      font-size: clamp(1.05rem, 2vw, 1.2rem);
+      font-size: 1.08rem;
     }
 
     .actions {
@@ -171,7 +178,7 @@
     }
 
     .section-heading {
-      max-width: 680px;
+      max-width: 750px;
       margin-bottom: 2rem;
     }
 
@@ -183,9 +190,51 @@
     }
 
     .section-heading p,
-    .about-copy {
+    .muted-copy {
       margin: 0;
       color: var(--muted);
+    }
+
+    .profile-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .profile-card {
+      padding: 1.4rem;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--card);
+    }
+
+    .profile-card h3 {
+      margin: 0 0 0.65rem;
+      font-size: 1.12rem;
+    }
+
+    .profile-card p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .skills li {
+      border: 1px solid #cde7e0;
+      border-radius: 999px;
+      padding: 0.32rem 0.72rem;
+      background: #eef8f5;
+      color: #164b43;
+      font-size: 0.88rem;
+      font-weight: 600;
     }
 
     .project-grid {
@@ -198,7 +247,7 @@
       display: flex;
       flex-direction: column;
       align-items: flex-start;
-      min-height: 245px;
+      min-height: 280px;
       padding: 1.5rem;
       border: 1px solid var(--line);
       border-radius: 10px;
@@ -206,8 +255,13 @@
       box-shadow: 0 8px 26px rgb(23 32 51 / 4%);
     }
 
+    .project.featured {
+      border-color: #60b8a7;
+      box-shadow: 0 8px 26px rgb(8 127 114 / 11%);
+    }
+
     .project-type {
-      margin: 0 0 0.8rem;
+      margin: 0 0 0.75rem;
       color: var(--accent);
       font-size: 0.76rem;
       font-weight: 750;
@@ -222,8 +276,13 @@
     }
 
     .project p:not(.project-type) {
-      margin: 0 0 1.3rem;
+      margin: 0 0 0.9rem;
       color: var(--muted);
+    }
+
+    .project .contribution {
+      color: var(--ink);
+      font-size: 0.94rem;
     }
 
     .project a {
@@ -231,13 +290,31 @@
       font-weight: 700;
     }
 
-    .about {
+    .project-preview {
+      display: block;
+      width: 100%;
+      max-height: 190px;
+      margin: 0 0 1rem;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      object-fit: cover;
+      object-position: top center;
+    }
+
+    .research {
       border-top: 1px solid var(--line);
       background: #fff;
     }
 
-    .about-copy {
-      max-width: 700px;
+    .acknowledgment {
+      max-width: 850px;
+      border-left: 4px solid var(--accent);
+      padding: 0.3rem 0 0.3rem 1.1rem;
+      color: var(--muted);
+    }
+
+    .acknowledgment strong {
+      color: var(--ink);
     }
 
     footer {
@@ -259,7 +336,7 @@
     }
 
     footer a {
-      color: #8fe6d1;
+      color: var(--accent-light);
     }
 
     @media (max-width: 680px) {
@@ -277,10 +354,10 @@
       }
 
       nav {
-        flex-wrap: wrap;
         gap: 1rem;
       }
 
+      .profile-grid,
       .project-grid {
         grid-template-columns: 1fr;
       }
@@ -301,10 +378,11 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header id="top">
     <div class="wrap nav">
-      <a class="brand" href="#top">Fiyametarose<span>.</span></a>
+      <a class="brand" href="#top">Fiyori Zemicheal Teklu<span>.</span></a>
       <nav aria-label="Main navigation">
-        <a href="#projects">Projects</a>
         <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
         <a href="https://github.com/Fiyametarose">GitHub</a>
       </nav>
     </div>
@@ -313,15 +391,63 @@
   <main id="main">
     <section class="hero" aria-labelledby="intro-title">
       <div class="wrap">
-        <p class="eyebrow">Software · Machine Learning · NLP</p>
-        <h1 id="intro-title">Building useful software with thoughtful AI.</h1>
+        <p class="eyebrow">Software engineering · Applied AI research</p>
+        <h1 id="intro-title">Fiyori Zemicheal Teklu</h1>
+        <p class="credentials">
+          BSc Software Engineering · United States International University–Africa
+          · Mastercard Foundation Scholar
+        </p>
         <p class="hero-copy">
-          I create and document practical software projects, from applied machine
-          learning prototypes to language technology and web experiences.
+          My project work explores responsible machine learning for health and
+          agriculture, low-resource NLP, and careful evaluation of AI-enabled
+          decision-support systems.
         </p>
         <div class="actions">
           <a class="button" href="#projects">Explore selected work</a>
-          <a class="hero-link" href="https://github.com/Fiyametarose">Visit GitHub ↗</a>
+          <a class="hero-link" href="https://github.com/Fiyametarose">GitHub profile ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Academic profile</p>
+          <h2 id="about-title">Research interests &amp; technical experience</h2>
+          <p>Research interests are reflected in the projects and methods presented below.</p>
+        </div>
+        <div class="profile-grid">
+          <article class="profile-card">
+            <h3>Research interests</h3>
+            <p>
+              Applied ML for public health and agriculture; English–Amharic and
+              other low-resource language technology; explainability, data
+              governance, and responsible evaluation.
+            </p>
+          </article>
+          <article class="profile-card">
+            <h3>Education &amp; scholarship</h3>
+            <p>
+              BSc Software Engineering at United States International
+              University–Africa. Mastercard Foundation Scholar.
+            </p>
+          </article>
+          <article class="profile-card">
+            <h3>Languages &amp; web</h3>
+            <ul class="skills">
+              <li>Python</li><li>SQL</li><li>HTML/CSS</li><li>JavaScript</li>
+              <li>FastAPI</li><li>Django</li><li>PostgreSQL</li><li>SQLAlchemy</li>
+            </ul>
+          </article>
+          <article class="profile-card">
+            <h3>ML, NLP &amp; research tooling</h3>
+            <ul class="skills">
+              <li>PyTorch</li><li>Hugging Face</li><li>scikit-learn</li>
+              <li>TensorFlow/Keras</li><li>XGBoost</li><li>SHAP</li>
+              <li>ChromaDB/RAG</li><li>SacreBLEU</li><li>pytest</li>
+              <li>GitHub Actions</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
@@ -330,43 +456,89 @@
       <div class="wrap">
         <div class="section-heading">
           <p class="eyebrow">Selected work</p>
-          <h2 id="projects-title">Projects with clear scope</h2>
-          <p>A few public projects, with limitations and data boundaries stated up front.</p>
+          <h2 id="projects-title">Methods, contributions, and boundaries</h2>
+          <p>
+            Project descriptions distinguish implemented workflows from
+            unverified data, weights, and performance claims.
+          </p>
         </div>
         <div class="project-grid">
-          <article class="project">
-            <p class="project-type">Public health · Research prototype</p>
-            <h3>MotherCare AI</h3>
+          <article class="project featured">
+            <p class="project-type">Featured · Collaborative agriculture AI</p>
+            <h3>FarmSra AI</h3>
             <p>
-              An academic prototype for synthetic maternal-vitals modeling and
-              local document retrieval. Not for clinical use.
+              A Django decision-support prototype combining crop-specific
+              MobileNetV2 image classifiers, weather context, multilingual
+              guidance, evidence-linked retrieval, and farmer-authorized expert
+              consultation. Model metadata scores are not field validation.
             </p>
-            <a href="https://github.com/Fiyametarose/MotherCare-AI">View repository ↗</a>
+            <a href="https://github.com/Fiyametarose/FarmSra-AI">View existing repository ↗</a>
           </article>
+
           <article class="project">
-            <p class="project-type">Public health · Forecasting</p>
+            <p class="project-type">Public health · Classification &amp; forecasting</p>
             <h3>SENTINEL</h3>
             <p>
-              A machine-learning project focused on disease surveillance and
-              outbreak forecasting.
+              A FastAPI/PostgreSQL prototype with JWT roles, a 132-feature
+              Random-Forest inference adapter, optional Prophet baselines, and
+              illustrative threshold-based alerts.
+            </p>
+            <p class="contribution">
+              <strong>My contribution:</strong> API authentication and
+              validation hardening, explicit model-availability behavior,
+              regression tests, and deployment documentation.
             </p>
             <a href="https://github.com/Fiyametarose/SENTINEL-Outbreak-Prediction">View repository ↗</a>
           </article>
+
+          <article class="project">
+            <img class="project-preview"
+                 src="https://raw.githubusercontent.com/Fiyametarose/MotherCare-AI/main/docs/screenshots/synthetic-example-form.png"
+                 alt="MotherCare AI local prototype showing its synthetic-only warning and example form"
+                 loading="lazy">
+            <p class="project-type">Public health · Synthetic research prototype</p>
+            <h3>MotherCare AI</h3>
+            <p>
+              A FastAPI prototype using synthetic maternal-vitals inputs,
+              XGBoost/Random-Forest classification, SHAP-style explanations,
+              and optional local ChromaDB retrieval. Not for clinical use.
+            </p>
+            <p class="contribution">
+              <strong>My contribution:</strong> synthetic-only training and
+              held-out tests, no clinical threshold overrides or automatic
+              follow-up, and privacy-minimized opt-in notifications.
+            </p>
+            <a href="https://github.com/Fiyametarose/MotherCare-AI">View repository ↗</a>
+          </article>
+
           <article class="project">
             <p class="project-type">NLP · English to Amharic</p>
             <h3>English–Amharic NMT</h3>
             <p>
-              A reproducible fine-tuning scaffold. No corpus or unverified
-              benchmark results are included.
+              A Hugging Face Marian fine-tuning scaffold with the `&gt;&gt;amh&lt;&lt;`
+              target prefix, deterministic source-grouped splits, and held-out
+              SacreBLEU evaluation.
+            </p>
+            <p class="contribution">
+              <strong>My contribution:</strong> reproducible training/evaluation
+              workflow, data provenance inputs, and split/prefix regression
+              tests. No corpus or unverified BLEU result is included.
             </p>
             <a href="https://github.com/Fiyametarose/English-Amharic-NMT">View repository ↗</a>
           </article>
+
           <article class="project">
             <p class="project-type">NLP · Voice interface</p>
             <h3>Voice Intent Assistant</h3>
             <p>
-              Code-only intent classification example. Model and dataset assets
-              are excluded; remote speech transcription is opt-in.
+              A source-only local Hugging Face/PyTorch intent-inference
+              example, using model-config labels and a local response map.
+              Google speech transcription is explicitly opt-in.
+            </p>
+            <p class="contribution">
+              <strong>My contribution:</strong> separated source from restricted
+              model/data assets and added tests for class mapping and
+              transcription consent.
             </p>
             <a href="https://github.com/Fiyametarose/Voice-Intent-Assistant">View repository ↗</a>
           </article>
@@ -374,17 +546,18 @@
       </div>
     </section>
 
-    <section class="about" id="about" aria-labelledby="about-title">
+    <section class="research" id="research" aria-labelledby="research-title">
       <div class="wrap">
         <div class="section-heading">
-          <p class="eyebrow">About</p>
-          <h2 id="about-title">Clear work, honest limits</h2>
+          <p class="eyebrow">Research acknowledgment</p>
+          <h2 id="research-title">Collaborative research</h2>
         </div>
-        <p class="about-copy">
-          This portfolio highlights public code and prototypes. Restricted
-          datasets, model artifacts, and unsupported performance claims are
-          intentionally left out. Explore the repositories for implementation
-          details, setup instructions, and project-specific limitations.
+        <p class="acknowledgment">
+          My collaborative FarmBuddy research contribution was acknowledged in
+          the ACM ICDA 2025 paper
+          <strong><a href="https://doi.org/10.1145/3772726.3772853">“Quantifying Climate Change Effects on Crop Yield Using Machine Learning:
+          A Case Study with FarmBuddy”</a></strong>. This is acknowledgment
+          credit, not a claim of paper authorship.
         </p>
       </div>
     </section>
@@ -392,7 +565,7 @@
 
   <footer>
     <div class="wrap">
-      <p>© 2026 Fiyametarose</p>
+      <p>© 2026 Fiyori Zemicheal Teklu</p>
       <p><a href="https://github.com/Fiyametarose">GitHub profile</a></p>
     </div>
   </footer>
