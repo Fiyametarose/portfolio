@@ -579,10 +579,15 @@
               <strong>Method and scope:</strong> seeded synthetic examples,
               stratified 80/20 evaluation, XGBoost with Random-Forest fallback,
               and SHAP or feature-importance explanations. Generated target
-              tiers come from illustrative rules; results are synthetic-only
-              and not clinical evidence.
+              tiers come from illustrative rules. The recorded 1,500-row run
+              scored 93.67% accuracy and 0.9055 macro-F1 on 300 held-out rows;
+              this measures synthetic rule recovery, not clinical outcomes.
             </p>
-            <a href="https://github.com/Fiyametarose/MotherCare-AI">View repository ↗</a>
+            <div class="project-links">
+              <a href="https://github.com/Fiyametarose/MotherCare-AI">View repository ↗</a>
+              <a href="https://github.com/Fiyametarose/MotherCare-AI/blob/main/docs/synthetic_evaluation.json">Evaluation report ↗</a>
+              <a href="https://github.com/Fiyametarose/MotherCare-AI/blob/main/docs/synthetic_evaluation.svg">Metrics chart ↗</a>
+            </div>
           </article>
 
           <article class="project">
@@ -596,9 +601,14 @@
               held-out SacreBLEU evaluation.
             </p>
             <p class="contribution">
-              The referenced corpus is unavailable and its license is
-              unverified, so no dataset, trained weights, or BLEU score is
-              presented.
+              The recovered corpus remains local pending verification of its
+              provenance, license, and translation alignment, so no dataset,
+              trained weights, or BLEU score is presented.
+            </p>
+            <p class="contribution">
+              <strong>Related project:</strong>
+              <a href="https://github.com/yanetniguse/LinguaFusion">LinguaFusion</a>
+              combines translation, interactive lessons, and chatbot practice.
             </p>
             <a href="https://github.com/Fiyametarose/English-Amharic-NMT">View repository ↗</a>
           </article>
