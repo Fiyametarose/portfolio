@@ -1,60 +1,400 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simple Webpage</title>
-    <style>
-        /* Basic reset */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected software, machine learning, and NLP projects by Fiyametarose.">
+  <meta name="theme-color" content="#111827">
+  <title>Fiyametarose | Software &amp; AI Portfolio</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172033;
+      --muted: #526078;
+      --paper: #f5f7fb;
+      --card: #ffffff;
+      --line: #dce3ed;
+      --accent: #087f72;
+      --accent-soft: #dff4ef;
+      --night: #111827;
+      --max-width: 1080px;
+    }
 
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f9;
-            color: #333;
-            padding: 20px;
-        }
+    * {
+      box-sizing: border-box;
+    }
 
-        h1 {
-            color: #5a67d8;
-        }
+    html {
+      scroll-behavior: smooth;
+    }
 
-        button {
-            padding: 10px 20px;
-            background-color: #5a67d8;
-            color: #fff;
-            border: none;
-            cursor: pointer;
-            margin-top: 10px;
-        }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
 
-        button:hover {
-            background-color: #4c51bf;
-        }
+    a {
+      color: var(--accent);
+      text-underline-offset: 0.2em;
+    }
 
-        #message {
-            margin-top: 20px;
-            color: #e53e3e;
-            font-size: 18px;
-        }
-    </style>
+    a:focus-visible {
+      outline: 3px solid #e49b31;
+      outline-offset: 4px;
+      border-radius: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 1rem;
+      top: -4rem;
+      z-index: 2;
+      padding: 0.6rem 0.9rem;
+      background: white;
+      color: var(--ink);
+    }
+
+    .skip-link:focus {
+      top: 1rem;
+    }
+
+    .wrap {
+      width: min(var(--max-width), calc(100% - 2.5rem));
+      margin-inline: auto;
+    }
+
+    header {
+      background: var(--night);
+      color: #f8fafc;
+    }
+
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .brand {
+      color: #fff;
+      font-weight: 750;
+      font-size: 1.08rem;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+    }
+
+    .brand span {
+      color: #5ee0c3;
+    }
+
+    nav {
+      display: flex;
+      gap: 1.4rem;
+    }
+
+    nav a {
+      color: #d4dbe7;
+      font-size: 0.94rem;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+    .hero {
+      padding-block: clamp(4rem, 11vw, 7.5rem);
+      background:
+        radial-gradient(ellipse at 85% 20%, rgb(94 224 195 / 14%), transparent 34%),
+        var(--night);
+      color: #f8fafc;
+    }
+
+    .eyebrow {
+      margin: 0 0 1rem;
+      color: #8fe6d1;
+      font-size: 0.78rem;
+      font-weight: 750;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 800px;
+      margin: 0;
+      font-size: clamp(2.6rem, 7vw, 5rem);
+      letter-spacing: -0.055em;
+      line-height: 1.08;
+    }
+
+    .hero-copy {
+      max-width: 650px;
+      margin: 1.4rem 0 2rem;
+      color: #cbd5e1;
+      font-size: clamp(1.05rem, 2vw, 1.2rem);
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .button {
+      display: inline-block;
+      border: 1px solid #6be0c6;
+      border-radius: 6px;
+      padding: 0.72rem 1rem;
+      background: #6be0c6;
+      color: #10251f;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .button:hover {
+      background: #9af0dc;
+      border-color: #9af0dc;
+    }
+
+    .hero-link {
+      color: #f8fafc;
+      font-weight: 650;
+    }
+
+    section {
+      padding-block: clamp(3.5rem, 8vw, 5.5rem);
+    }
+
+    .section-heading {
+      max-width: 680px;
+      margin-bottom: 2rem;
+    }
+
+    .section-heading h2 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.9rem, 4vw, 2.6rem);
+      letter-spacing: -0.04em;
+      line-height: 1.2;
+    }
+
+    .section-heading p,
+    .about-copy {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .project {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      min-height: 245px;
+      padding: 1.5rem;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--card);
+      box-shadow: 0 8px 26px rgb(23 32 51 / 4%);
+    }
+
+    .project-type {
+      margin: 0 0 0.8rem;
+      color: var(--accent);
+      font-size: 0.76rem;
+      font-weight: 750;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .project h3 {
+      margin: 0 0 0.55rem;
+      font-size: 1.27rem;
+      line-height: 1.3;
+    }
+
+    .project p:not(.project-type) {
+      margin: 0 0 1.3rem;
+      color: var(--muted);
+    }
+
+    .project a {
+      margin-top: auto;
+      font-weight: 700;
+    }
+
+    .about {
+      border-top: 1px solid var(--line);
+      background: #fff;
+    }
+
+    .about-copy {
+      max-width: 700px;
+    }
+
+    footer {
+      padding-block: 1.4rem;
+      background: var(--night);
+      color: #cbd5e1;
+      font-size: 0.92rem;
+    }
+
+    footer .wrap {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    footer p {
+      margin: 0;
+    }
+
+    footer a {
+      color: #8fe6d1;
+    }
+
+    @media (max-width: 680px) {
+      .wrap {
+        width: min(var(--max-width), calc(100% - 1.5rem));
+      }
+
+      .nav {
+        min-height: 68px;
+        align-items: flex-start;
+        flex-direction: column;
+        justify-content: center;
+        gap: 0.35rem;
+        padding-block: 0.8rem;
+      }
+
+      nav {
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+
+      .project-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .project {
+        min-height: 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
 </head>
-
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="top">
+    <div class="wrap nav">
+      <a class="brand" href="#top">Fiyametarose<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="https://github.com/Fiyametarose">GitHub</a>
+      </nav>
+    </div>
+  </header>
 
-    <h1>Welcome to My Simple Webpage</h1>
-    <p>This is a paragraph of text on my webpage.</p>
+  <main id="main">
+    <section class="hero" aria-labelledby="intro-title">
+      <div class="wrap">
+        <p class="eyebrow">Software · Machine Learning · NLP</p>
+        <h1 id="intro-title">Building useful software with thoughtful AI.</h1>
+        <p class="hero-copy">
+          I create and document practical software projects, from applied machine
+          learning prototypes to language technology and web experiences.
+        </p>
+        <div class="actions">
+          <a class="button" href="#projects">Explore selected work</a>
+          <a class="hero-link" href="https://github.com/Fiyametarose">Visit GitHub ↗</a>
+        </div>
+      </div>
+    </section>
 
-    <button onclick="changeText()">Click Me</button>
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Selected work</p>
+          <h2 id="projects-title">Projects with clear scope</h2>
+          <p>A few public projects, with limitations and data boundaries stated up front.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project">
+            <p class="project-type">Public health · Research prototype</p>
+            <h3>MotherCare AI</h3>
+            <p>
+              An academic prototype for synthetic maternal-vitals modeling and
+              local document retrieval. Not for clinical use.
+            </p>
+            <a href="https://github.com/Fiyametarose/MotherCare-AI">View repository ↗</a>
+          </article>
+          <article class="project">
+            <p class="project-type">Public health · Forecasting</p>
+            <h3>SENTINEL</h3>
+            <p>
+              A machine-learning project focused on disease surveillance and
+              outbreak forecasting.
+            </p>
+            <a href="https://github.com/Fiyametarose/SENTINEL-Outbreak-Prediction">View repository ↗</a>
+          </article>
+          <article class="project">
+            <p class="project-type">NLP · English to Amharic</p>
+            <h3>English–Amharic NMT</h3>
+            <p>
+              A reproducible fine-tuning scaffold. No corpus or unverified
+              benchmark results are included.
+            </p>
+            <a href="https://github.com/Fiyametarose/English-Amharic-NMT">View repository ↗</a>
+          </article>
+          <article class="project">
+            <p class="project-type">NLP · Voice interface</p>
+            <h3>Voice Intent Assistant</h3>
+            <p>
+              Code-only intent classification example. Model and dataset assets
+              are excluded; remote speech transcription is opt-in.
+            </p>
+            <a href="https://github.com/Fiyametarose/Voice-Intent-Assistant">View repository ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
 
-    <p id="message"></p>
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">Clear work, honest limits</h2>
+        </div>
+        <p class="about-copy">
+          This portfolio highlights public code and prototypes. Restricted
+          datasets, model artifacts, and unsupported performance claims are
+          intentionally left out. Explore the repositories for implementation
+          details, setup instructions, and project-specific limitations.
+        </p>
+      </div>
+    </section>
+  </main>
 
-    <script src="script.js"></script>
+  <footer>
+    <div class="wrap">
+      <p>© 2026 Fiyametarose</p>
+      <p><a href="https://github.com/Fiyametarose">GitHub profile</a></p>
+    </div>
+  </footer>
 </body>
-
 </html>
