@@ -591,6 +591,59 @@
           </article>
 
           <article class="project">
+            <img class="project-preview"
+                 src="https://raw.githubusercontent.com/Fiyametarose/Concrete-Strength-Prediction/main/results/actual_vs_predicted.png"
+                 alt="Actual versus predicted concrete compressive strength plot"
+                 loading="lazy">
+            <p class="project-type">Machine learning · Regression</p>
+            <h3>Concrete Strength Prediction</h3>
+            <p>
+              I consolidated Ridge and KNN regression into one reproducible
+              study using the UCI Concrete Compressive Strength dataset.
+            </p>
+            <p class="contribution">
+              <strong>Method:</strong> 80/20 held-out split, shuffled 5-fold
+              cross-validation on training data, and preprocessing fitted only
+              within each training fold. The reproduced KNN model selected 7
+              neighbors, distance weights, and Euclidean distance: RMSE
+              7.60 MPa, MAE 5.69 MPa, and R² 0.776 on the held-out test set.
+              Dataset license: CC BY 4.0.
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/Fiyametarose/Concrete-Strength-Prediction">View repository ↗</a>
+              <a href="https://github.com/Fiyametarose/Concrete-Strength-Prediction/blob/main/results/metrics.json">Metrics ↗</a>
+              <a href="https://github.com/Fiyametarose/Concrete-Strength-Prediction/blob/main/results/residual_analysis.png">Residual plots ↗</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <img class="project-preview"
+                 src="https://raw.githubusercontent.com/Fiyametarose/Medical-Appointment-NoShow-Prediction/main/results/confusion_matrix.png"
+                 alt="Held-out confusion matrix for medical appointment no-show prediction"
+                 loading="lazy">
+            <p class="project-type">Machine learning · Patient-aware classification</p>
+            <h3>Medical Appointment No-Show Prediction</h3>
+            <p>
+              I rebuilt the final appointment no-show classification
+              experiment with patient-level grouping, leakage-safe
+              preprocessing, fold-only resampling, and threshold selection.
+            </p>
+            <p class="contribution">
+              <strong>Held-out result:</strong> KNN achieved 0.542 accuracy,
+              0.260 precision, 0.689 recall, 0.377 F1, 0.597 balanced accuracy,
+              and 0.277 PR-AUC. The majority baseline reached 0.799 accuracy
+              and 0.201 PR-AUC. The Kaggle dataset is CC BY-NC-SA 4.0;
+              patient and appointment identifiers are not published. No
+              clinical validation is claimed.
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/Fiyametarose/Medical-Appointment-NoShow-Prediction">View repository ↗</a>
+              <a href="https://github.com/Fiyametarose/Medical-Appointment-NoShow-Prediction/blob/main/results/metrics.json">Metrics ↗</a>
+              <a href="https://github.com/Fiyametarose/Medical-Appointment-NoShow-Prediction/blob/main/results/precision_recall_curve.png">PR curve ↗</a>
+            </div>
+          </article>
+
+          <article class="project">
             <p class="project-type">NLP · English to Amharic</p>
             <h3>English–Amharic NMT</h3>
             <p>
