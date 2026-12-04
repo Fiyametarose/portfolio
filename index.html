@@ -4,8 +4,31 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Fiyori Zemicheal Teklu: software engineering, applied AI research, and selected projects.">
-  <meta name="theme-color" content="#111827">
+  <meta name="theme-color" content="#0B1324">
   <title>Fiyori Zemicheal Teklu | Research &amp; Software Portfolio</title>
+  <meta name="author" content="Fiyori Zemicheal Teklu">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://fiyametarose.github.io/portfolio/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://fiyametarose.github.io/portfolio/">
+  <meta property="og:title" content="Fiyori Zemicheal Teklu | Software Engineering and Applied AI">
+  <meta property="og:description" content="Software engineering, applied machine learning, and responsible AI research projects by Fiyori Zemicheal Teklu.">
+  <meta property="og:image" content="https://fiyametarose.github.io/portfolio/assets/social-preview.png">
+  <meta property="og:image:alt" content="Fiyori Zemicheal Teklu | Software Engineering and Applied Machine Learning">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Fiyori Zemicheal Teklu",
+      "alternateName": ["Fiyori Zemicheal", "Fiyametarose"],
+      "url": "https://fiyametarose.github.io/portfolio/",
+      "sameAs": ["https://github.com/Fiyametarose"]
+    }
+  }
+  </script>
   <style>
     :root {
       color-scheme: light;
@@ -16,7 +39,7 @@
       --line: #dce3ed;
       --accent: #087f72;
       --accent-light: #8fe6d1;
-      --night: #111827;
+      --night: #0B1324;
       --max-width: 1080px;
     }
 
@@ -67,7 +90,7 @@
 
     header {
       background: var(--night);
-      color: #f8fafc;
+      color: #F1F5F9;
     }
 
     .nav {
@@ -86,7 +109,7 @@
     }
 
     .brand span {
-      color: #5ee0c3;
+      color: #2DD4BF;
     }
 
     nav {
@@ -108,10 +131,8 @@
 
     .hero {
       padding-block: clamp(4rem, 10vw, 7rem);
-      background:
-        radial-gradient(ellipse at 85% 20%, rgb(94 224 195 / 14%), transparent 34%),
-        var(--night);
-      color: #f8fafc;
+      background: var(--night);
+      color: #F1F5F9;
     }
 
     .eyebrow {
@@ -138,6 +159,31 @@
       font-weight: 650;
     }
 
+    .hero-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) clamp(150px, 23vw, 250px);
+      align-items: center;
+      gap: clamp(1.5rem, 5vw, 4.5rem);
+    }
+
+    .hero-portrait {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid #303D4F;
+      border-radius: 12px;
+    }
+
+    @media (max-width: 680px) {
+      .hero-layout {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero-portrait {
+        width: min(144px, 100%);
+      }
+    }
+
     .hero-copy {
       max-width: 700px;
       margin: 1rem 0 2rem;
@@ -154,10 +200,10 @@
 
     .button {
       display: inline-block;
-      border: 1px solid #6be0c6;
+      border: 1px solid #2DD4BF;
       border-radius: 6px;
       padding: 0.72rem 1rem;
-      background: #6be0c6;
+      background: #2DD4BF;
       color: #10251f;
       font-weight: 700;
       text-decoration: none;
@@ -169,7 +215,7 @@
     }
 
     .hero-link {
-      color: #f8fafc;
+      color: #F1F5F9;
       font-weight: 650;
     }
 
@@ -303,10 +349,10 @@
     }
 
     .model-results div {
-      border: 1px solid #cde7e0;
+      border: 1px solid var(--line);
       border-radius: 6px;
       padding: 0.55rem 0.65rem;
-      background: #f4faf8;
+      background: var(--card);
     }
 
     .model-results dt {
@@ -354,7 +400,7 @@
 
     .research {
       border-top: 1px solid var(--line);
-      background: #fff;
+      background: var(--card);
     }
 
     .acknowledgment {
@@ -422,6 +468,22 @@
       }
     }
 
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --ink: #F1F5F9;
+        --muted: #94A3B8;
+        --paper: #0B1324;
+        --card: #14243B;
+        --line: #303D4F;
+        --accent: #2DD4BF;
+      }
+
+      .skip-link {
+        background: var(--card);
+      }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       html {
         scroll-behavior: auto;
@@ -446,21 +508,25 @@
 
   <main id="main">
     <section class="hero" aria-labelledby="intro-title">
-      <div class="wrap">
-        <p class="eyebrow">Software engineering · Applied AI research</p>
-        <h1 id="intro-title">Fiyori Zemicheal Teklu</h1>
-        <p class="credentials">
-          BSc Software Engineering · United States International University–Africa
-        </p>
-        <p class="hero-copy">
-          My project work explores responsible machine learning for health and
-          agriculture, low-resource NLP, and careful evaluation of AI-enabled
-          decision-support systems.
-        </p>
-        <div class="actions">
-          <a class="button" href="#ai-projects">Explore selected work</a>
-          <a class="hero-link" href="https://github.com/Fiyametarose">GitHub profile ↗</a>
+      <div class="wrap hero-layout">
+        <div>
+          <p class="eyebrow">Software engineering · Applied AI research</p>
+          <h1 id="intro-title">Fiyori Zemicheal Teklu</h1>
+          <p class="credentials">
+            BSc Software Engineering · United States International University–Africa
+          </p>
+          <p class="hero-copy">
+            My project work explores responsible machine learning for health and
+            agriculture, low-resource NLP, and careful evaluation of AI-enabled
+            decision-support systems.
+          </p>
+          <div class="actions">
+            <a class="button" href="#ai-projects">Explore selected work</a>
+            <a class="hero-link" href="https://github.com/Fiyametarose">GitHub profile ↗</a>
+          </div>
         </div>
+        <img class="hero-portrait" src="assets/fiyori-zemicheal-teklu.jpg"
+             width="535" height="625" alt="Portrait of Fiyori Zemicheal Teklu" decoding="async">
       </div>
     </section>
 
