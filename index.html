@@ -159,31 +159,6 @@
       font-weight: 650;
     }
 
-    .hero-layout {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) clamp(150px, 23vw, 250px);
-      align-items: center;
-      gap: clamp(1.5rem, 5vw, 4.5rem);
-    }
-
-    .hero-portrait {
-      display: block;
-      width: 100%;
-      height: auto;
-      border: 1px solid #303D4F;
-      border-radius: 12px;
-    }
-
-    @media (max-width: 680px) {
-      .hero-layout {
-        grid-template-columns: minmax(0, 1fr);
-      }
-
-      .hero-portrait {
-        width: min(144px, 100%);
-      }
-    }
-
     .hero-copy {
       max-width: 700px;
       margin: 1rem 0 2rem;
@@ -508,25 +483,21 @@
 
   <main id="main">
     <section class="hero" aria-labelledby="intro-title">
-      <div class="wrap hero-layout">
-        <div>
-          <p class="eyebrow">Software engineering · Applied AI research</p>
-          <h1 id="intro-title">Fiyori Zemicheal Teklu</h1>
-          <p class="credentials">
-            BSc Software Engineering · United States International University–Africa
-          </p>
-          <p class="hero-copy">
-            My project work explores responsible machine learning for health and
-            agriculture, low-resource NLP, and careful evaluation of AI-enabled
-            decision-support systems.
-          </p>
-          <div class="actions">
-            <a class="button" href="#ai-projects">Explore selected work</a>
-            <a class="hero-link" href="https://github.com/Fiyametarose">GitHub profile ↗</a>
-          </div>
+      <div class="wrap">
+        <p class="eyebrow">Software engineering · Applied AI research</p>
+        <h1 id="intro-title">Fiyori Zemicheal Teklu</h1>
+        <p class="credentials">
+          BSc Software Engineering · United States International University–Africa
+        </p>
+        <p class="hero-copy">
+          My project work explores responsible machine learning for health and
+          agriculture, low-resource NLP, and careful evaluation of AI-enabled
+          decision-support systems.
+        </p>
+        <div class="actions">
+          <a class="button" href="#ai-projects">Explore selected work</a>
+          <a class="hero-link" href="https://github.com/Fiyametarose">GitHub profile ↗</a>
         </div>
-        <img class="hero-portrait" src="assets/fiyori-zemicheal-teklu.jpg"
-             width="535" height="625" alt="Portrait of Fiyori Zemicheal Teklu" decoding="async">
       </div>
     </section>
 
