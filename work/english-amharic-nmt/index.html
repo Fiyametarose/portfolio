@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>English–Amharic NMT | Fiyori Zemicheal Teklu</title>
+<meta name="description" content="A reproducible scaffold for low-resource English-to-Amharic translation.">
+<meta name="author" content="Fiyori Zemicheal Teklu">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://fiyametarose.github.io/portfolio/work/english-amharic-nmt/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fiyametarose.github.io/portfolio/work/english-amharic-nmt/">
+<meta property="og:title" content="English–Amharic NMT | Fiyori Zemicheal Teklu">
+<meta property="og:description" content="A reproducible scaffold for low-resource English-to-Amharic translation.">
+<meta property="og:image" content="https://fiyametarose.github.io/portfolio/assets/social-english-amharic-nmt.png">
+<meta property="og:image:alt" content="English–Amharic NMT | Fiyori Zemicheal Teklu">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="../../assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="../../assets/site.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap"><a class="brand" href="../../index.html">Fiyori Zemicheal Teklu</a><nav aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../index.html#work">Work</a><a href="../../index.html#research">Research</a><a href="../../index.html#about">About</a><a href="../../cv/index.html">CV</a><a href="../../index.html#contact">Contact</a></nav></div></header>
+<main id="main"><article class="wrap case">
+<p><a href="../../index.html#work">All selected work</a></p>
+<p class="label">Language technology · Experiment scaffold</p><h1>English–Amharic NMT</h1><p class="lead">A reproducible scaffold for low-resource English-to-Amharic translation.</p>
+<div class="actions"><a class="button" href="https://github.com/Fiyametarose/English-Amharic-NMT">View repository</a></div>
+<h2>Role and contributions</h2><p>I replaced an unreproducible notebook workflow with a testable training scaffold, deterministic splits, and dataset provenance.</p>
+<h2>System architecture</h2><ol class="flow"><li>Normalize and validate attributed sentence pairs.</li><li>Group by source before seeded training, validation, and internal test splits.</li><li>Fine-tune the Marian model and select a checkpoint by validation loss.</li><li>Evaluate internal held-out predictions with SacreBLEU and record the evaluation signature.</li></ol>
+<h2>Implementation and constraints</h2><p>The scaffold uses a Marian English–Amharic target prefix and includes synthetic tests that do not require downloading a model.</p>
+
+<h2>Method, evidence and limitations</h2><p>
+              I explored sequence-to-sequence translation with
+              Helsinki-NLP's Marian model and its <code>&gt;&gt;amh&lt;&lt;</code> target
+              prefix. The experiment scaffold uses deterministic
+              source-grouped splits, validation-loss checkpoint selection, and
+              held-out SacreBLEU evaluation.
+            </p><p class="contribution">
+              The full 2,030-pair HornMT English–Amharic corpus is published
+              with CC BY 4.0 attribution. The recovered historical CSV remains
+              separate and local. Any score will describe an internal
+              source-grouped holdout, not an independent benchmark evaluation;
+              no BLEU result is claimed.
+            </p><p class="contribution">
+<strong>Related project:</strong>
+<a href="https://github.com/yanetniguse/LinguaFusion">LinguaFusion</a>
+              combines translation, interactive lessons, and chatbot practice.
+            </p><div class="project-links">
+<a href="https://github.com/Fiyametarose/English-Amharic-NMT">View repository</a>
+<a href="https://github.com/Fiyametarose/English-Amharic-NMT/tree/main/datasets">HornMT dataset attribution</a>
+</div>
+<h2>Future work</h2><p>Record a reproducible run and evaluate generalization on a separately governed independent test set.</p></article></main>
+<footer class="site-footer"><div class="wrap"><p>Fiyori Zemicheal Teklu</p><a href="https://github.com/Fiyametarose">GitHub · Fiyametarose</a></div></footer>
+</body>
+</html>

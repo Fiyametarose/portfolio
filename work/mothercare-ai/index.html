@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MotherCare AI | Fiyori Zemicheal Teklu</title>
+<meta name="description" content="A prototype for examining maternal vital-sign features and explaining generated risk tiers.">
+<meta name="author" content="Fiyori Zemicheal Teklu">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://fiyametarose.github.io/portfolio/work/mothercare-ai/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fiyametarose.github.io/portfolio/work/mothercare-ai/">
+<meta property="og:title" content="MotherCare AI | Fiyori Zemicheal Teklu">
+<meta property="og:description" content="A prototype for examining maternal vital-sign features and explaining generated risk tiers.">
+<meta property="og:image" content="https://fiyametarose.github.io/portfolio/assets/social-mothercare-ai.png">
+<meta property="og:image:alt" content="MotherCare AI | Fiyori Zemicheal Teklu">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="../../assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="../../assets/site.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap"><a class="brand" href="../../index.html">Fiyori Zemicheal Teklu</a><nav aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../index.html#work">Work</a><a href="../../index.html#research">Research</a><a href="../../index.html#about">About</a><a href="../../cv/index.html">CV</a><a href="../../index.html#contact">Contact</a></nav></div></header>
+<main id="main"><article class="wrap case">
+<p><a href="../../index.html#work">All selected work</a></p>
+<p class="label">Maternal health · Synthetic research prototype</p><h1>MotherCare AI</h1><p class="lead">A prototype for examining maternal vital-sign features and explaining generated risk tiers.</p>
+<div class="actions"><a class="button" href="https://github.com/Fiyametarose/MotherCare-AI">View repository</a></div>
+<h2>Role and contributions</h2><p>I developed the vitals workflow and interface, documented the synthetic experiment, and added tests around model and privacy behavior.</p>
+<h2>System architecture</h2><ol class="flow"><li>Generate seeded synthetic observations and rule-derived target tiers.</li><li>Engineer pulse pressure and mean arterial pressure, then use a stratified split.</li><li>Train XGBoost or fall back to Random Forest. Use SHAP where available.</li><li>Show results in the web interface. Optional ChromaDB retrieval supports document exploration.</li></ol>
+<h2>Implementation and constraints</h2><p>The repository uses synthetic inputs, temporary test data, and a feature-importance fallback for explainability. Data and targets share one generator.</p>
+<figure><img alt="MotherCare AI local prototype showing its synthetic-only warning and example form" class="project-preview" decoding="async" height="900" loading="lazy" src="../../assets/mothercare-interface.webp" width="842"/><figcaption>MotherCare AI running with synthetic example inputs.</figcaption></figure>
+<h2>Method, evidence and limitations</h2><p>
+              I developed a maternal-vitals research prototype and interface
+              using engineered features such as pulse pressure and mean
+              arterial pressure, plus optional local ChromaDB document
+              retrieval.
+            </p><p class="contribution">
+<strong>Method and scope:</strong> seeded synthetic examples,
+              stratified 80/20 evaluation, XGBoost with Random-Forest fallback,
+              and SHAP or feature-importance explanations. Generated target
+              tiers come from illustrative rules. The recorded 1,500-row run
+              scored 93.67% accuracy and 0.9055 macro-F1 on 300 held-out rows;
+              this measures synthetic rule recovery, not clinical outcomes.
+            </p><div class="project-links">
+<a href="https://github.com/Fiyametarose/MotherCare-AI">View repository</a>
+<a href="https://github.com/Fiyametarose/MotherCare-AI/blob/main/docs/synthetic_evaluation.json">Evaluation report</a>
+<a href="https://github.com/Fiyametarose/MotherCare-AI/blob/main/docs/synthetic_evaluation.svg">Metrics chart</a>
+</div>
+<h2>Future work</h2><p>Any real-world evaluation would require appropriate governance, independently collected data, and a separate validation protocol.</p></article></main>
+<footer class="site-footer"><div class="wrap"><p>Fiyori Zemicheal Teklu</p><a href="https://github.com/Fiyametarose">GitHub · Fiyametarose</a></div></footer>
+</body>
+</html>

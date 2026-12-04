@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FarmSra AI | Fiyori Zemicheal Teklu</title>
+<meta name="description" content="A crop-health workflow that connects leaf-image assessment with local context and follow-up.">
+<meta name="author" content="Fiyori Zemicheal Teklu">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://fiyametarose.github.io/portfolio/work/farmsra-ai/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fiyametarose.github.io/portfolio/work/farmsra-ai/">
+<meta property="og:title" content="FarmSra AI | Fiyori Zemicheal Teklu">
+<meta property="og:description" content="A crop-health workflow that connects leaf-image assessment with local context and follow-up.">
+<meta property="og:image" content="https://fiyametarose.github.io/portfolio/assets/social-farmsra-ai.png">
+<meta property="og:image:alt" content="FarmSra AI | Fiyori Zemicheal Teklu">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="../../assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="../../assets/site.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap"><a class="brand" href="../../index.html">Fiyori Zemicheal Teklu</a><nav aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../index.html#work">Work</a><a href="../../index.html#research">Research</a><a href="../../index.html#about">About</a><a href="../../cv/index.html">CV</a><a href="../../index.html#contact">Contact</a></nav></div></header>
+<main id="main"><article class="wrap case">
+<p><a href="../../index.html#work">All selected work</a></p>
+<p class="label">Crop health · Research prototype</p><h1>FarmSra AI</h1><p class="lead">A crop-health workflow that connects leaf-image assessment with local context and follow-up.</p>
+<div class="actions"><a class="button" href="https://github.com/Fiyametarose/FarmSra-AI">View repository</a></div>
+<h2>Role and contributions</h2><p>I developed the Django prototype and integrated the crop-specific classifiers with cases, weather context, retrieval, and farmer-authorized consultation.</p>
+<h2>System architecture</h2><ol class="flow"><li>Farmer submits a crop-leaf image and creates a case.</li><li>Django routes supported crops to a MobileNetV2/Keras classifier using 224 × 224 RGB input.</li><li>Weather, case history, and retrieved evidence inform multilingual guidance and follow-up.</li><li>Farmers can authorize an expert consultation where appropriate.</li></ol>
+<h2>Implementation and constraints</h2><p>Crop-specific classifiers and a case history keep model output connected to the context farmers and reviewers need. Classifier weights are distributed separately.</p>
+
+<h2>Method, evidence and limitations</h2><p>
+              I developed a Django crop-health decision-support prototype
+              connecting crop-leaf assessment, case history, local weather,
+              multilingual guidance, evidence-linked retrieval, follow-up, and
+              farmer-authorized expert consultation. It integrates
+              MobileNetV2/Keras image classifiers for 224 × 224 RGB inputs.
+            </p><p class="contribution"><strong>Held-out accuracy documented in model-export metadata:</strong></p><dl aria-label="FarmSra model-export accuracy by crop" class="model-results">
+<div><dt>Tomato · 10 classes</dt><dd>93.59%</dd></div>
+<div><dt>Potato · 3 classes</dt><dd>98.15%</dd></div>
+<div><dt>Maize · 4 classes</dt><dd>96.35%</dd></div>
+</dl><p class="evidence-note">
+              These are repository-documented metadata values, not independently
+              reproduced here or field-performance evidence. Calibration,
+              disease severity, and treatment effectiveness are not established;
+              model weights are distributed separately.
+            </p><a href="https://github.com/Fiyametarose/FarmSra-AI">View existing repository</a>
+<h2>Future work</h2><p>Check calibration and field performance with consented, representative imagery. Evaluate guidance quality and localization separately.</p></article></main>
+<footer class="site-footer"><div class="wrap"><p>Fiyori Zemicheal Teklu</p><a href="https://github.com/Fiyametarose">GitHub · Fiyametarose</a></div></footer>
+</body>
+</html>

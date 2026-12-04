@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project archive | Fiyori Zemicheal Teklu</title>
+<meta name="description" content="Software projects, reproducible machine learning experiments, and QA case studies by Fiyori Zemicheal Teklu.">
+<meta name="author" content="Fiyori Zemicheal Teklu">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://fiyametarose.github.io/portfolio/archive/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fiyametarose.github.io/portfolio/archive/">
+<meta property="og:title" content="Project archive | Fiyori Zemicheal Teklu">
+<meta property="og:description" content="Software projects, reproducible machine learning experiments, and QA case studies by Fiyori Zemicheal Teklu.">
+<meta property="og:image" content="https://fiyametarose.github.io/portfolio/assets/social-archive.png">
+<meta property="og:image:alt" content="Project archive | Fiyori Zemicheal Teklu">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="../assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="../assets/site.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap"><a class="brand" href="../index.html">Fiyori Zemicheal Teklu</a><nav aria-label="Main navigation"><a href="../index.html">Home</a><a href="../index.html#work">Work</a><a href="../index.html#research">Research</a><a href="../index.html#about">About</a><a href="../cv/index.html">CV</a><a href="../index.html#contact">Contact</a></nav></div></header>
+<main id="main"><div class="wrap case"><h1>Project archive</h1><div class="archive"><article><h2>Concrete Strength Prediction</h2>
+<img alt="Actual versus predicted concrete compressive strength plot" class="project-preview" decoding="async" height="900" loading="lazy" src="../assets/concrete-evaluation.webp" width="900"/>
+<p class="project-type">Machine learning · Regression</p>
+
+<p>
+              I consolidated Ridge and KNN regression into one reproducible
+              study using the UCI Concrete Compressive Strength dataset.
+            </p>
+<p class="contribution">
+<strong>Method:</strong> 80/20 held-out split, shuffled 5-fold
+              cross-validation on training data, and preprocessing fitted only
+              within each training fold. The reproduced KNN model selected 7
+              neighbors, distance weights, and Euclidean distance: RMSE
+              7.60 MPa, MAE 5.69 MPa, and R² 0.776 on the held-out test set.
+              Dataset license: CC BY 4.0.
+            </p>
+<div class="project-links">
+<a href="https://github.com/Fiyametarose/Concrete-Strength-Prediction">View repository</a>
+<a href="https://github.com/Fiyametarose/Concrete-Strength-Prediction/blob/main/results/metrics.json">Metrics</a>
+<a href="https://github.com/Fiyametarose/Concrete-Strength-Prediction/blob/main/results/residual_analysis.png">Residual plots</a>
+</div>
+</article><article><h2>Medical Appointment No-Show Prediction</h2>
+<img alt="Held-out confusion matrix for medical appointment no-show prediction" class="project-preview" decoding="async" height="750" loading="lazy" src="../assets/appointment-evaluation.webp" width="900"/>
+<p class="project-type">Machine learning · Patient-aware classification</p>
+
+<p>
+              I rebuilt the final appointment no-show classification
+              experiment with patient-level grouping, leakage-safe
+              preprocessing, fold-only resampling, and threshold selection.
+            </p>
+<p class="contribution">
+<strong>Held-out result:</strong> KNN achieved 0.542 accuracy,
+              0.260 precision, 0.689 recall, 0.377 F1, 0.597 balanced accuracy,
+              and 0.277 PR-AUC. The majority baseline reached 0.799 accuracy
+              and 0.201 PR-AUC. The Kaggle dataset is CC BY-NC-SA 4.0;
+              patient and appointment identifiers are not published. No
+              clinical validation is claimed.
+            </p>
+<div class="project-links">
+<a href="https://github.com/Fiyametarose/Medical-Appointment-NoShow-Prediction">View repository</a>
+<a href="https://github.com/Fiyametarose/Medical-Appointment-NoShow-Prediction/blob/main/results/metrics.json">Metrics</a>
+<a href="https://github.com/Fiyametarose/Medical-Appointment-NoShow-Prediction/blob/main/results/precision_recall_curve.png">PR curve</a>
+</div>
+</article><article><h2>Voice Intent Assistant</h2>
+<p class="project-type">NLP · Voice interface</p>
+
+<p>
+              Developed in the context of my internship at <strong>Zemen
+              Bazar</strong>, this assistant connects speech input, a Hugging
+              Face intent classifier, local response mapping, and
+              text-to-speech.
+            </p>
+<p class="contribution">
+              The public implementation uses model-configured class labels and
+              a local response CSV. Microphone transcription is explicitly
+              opt-in because it sends audio to Google's speech service; no
+              confidential internship material, model weights, or dataset are
+              published.
+            </p>
+<a href="https://github.com/Fiyametarose/Voice-Intent-Assistant">View repository</a>
+</article><article><h2>USIU Lost and Found</h2>
+<p class="project-type">Collaborative · Campus web application</p>
+
+<p>
+              A campus lost-and-found application built with Flask and SQLite.
+            </p>
+<p class="contribution">
+<strong>My merged contributions:</strong> item reporting and
+              search, ownership claims, authentication, safe image uploads,
+              application integration, and testing.
+            </p>
+<div class="project-links">
+<a href="https://github.com/Mkara-21/Usiu_LostAndFoundWebsite">Repository</a>
+<a href="https://github.com/Mkara-21/Usiu_LostAndFoundWebsite/pull/12">Merged PR #12</a>
+</div>
+</article><article><h2>Recipe Website</h2>
+<p class="project-type">Earlier project · Frontend development</p>
+
+<p>
+              An earlier frontend project featuring recipe pages, responsive
+              navigation, and chatbot integration.
+            </p>
+<p class="contribution">
+<strong>Technology:</strong> HTML, CSS, and JavaScript.
+            </p>
+<div class="project-links">
+<a href="https://github.com/Fiyametarose/recipie_project">View repository</a>
+<a href="https://recipie-project.vercel.app">Live website</a>
+</div>
+</article><article><h2>Mood Journal for Android</h2>
+<p class="project-type">Android · Local-only journal</p>
+
+<p>
+              A native app for daily mood tracking and journal entries, with
+              drafts, search, mood/date filtering, editing, and deletion.
+              Entries are stored locally with Room; backup and device transfer
+              are disabled.
+            </p>
+<p class="contribution">
+<strong>Technology:</strong> Java, Android SDK, AndroidX, Room,
+              Gradle, and JUnit.
+            </p>
+<div class="project-links">
+<a href="https://github.com/Fiyametarose/Mood-Journal-Android">Repository</a>
+<a href="https://github.com/Fiyametarose/Mood-Journal-Android/releases/download/v1.0.0-debug/app-debug.apk">Download debug APK (development build)</a>
+</div>
+<p class="muted-copy">Development build only; not a signed production release.</p>
+</article><article><h2>ShopHub</h2>
+<p class="project-type">Django · Multi-vendor commerce demo</p>
+
+<p>
+              An academic e-commerce application with product search, buyer
+              carts, checkout and refund-request workflows, plus seller
+              product, stock, and order tools.
+            </p>
+<p class="contribution">
+<strong>Technology:</strong> Python, Django, SQLite for local
+              development, PostgreSQL configuration, Stripe test mode, and
+              pytest. Synthetic data only; no live deployment or real
+              transactions.
+            </p>
+<a href="https://github.com/Fiyametarose/ShopHub">View repository</a>
+</article><article><h2>WordPress QA Testing</h2>
+<p class="project-type">Collaborative · Testing case study</p>
+
+<p>
+              An April 2025 SWE3050 report documenting WordPress testing with
+              Selenium/Python, PHPUnit/PHP, Docker/MySQL, WPScan, and manual
+              responsive and cross-browser checks.
+            </p>
+<p class="contribution">
+              Original scripts and a runnable environment were not recovered.
+              Reported outcomes are inconsistent and unreproduced; security
+              observations are unverified, not confirmed vulnerabilities.
+            </p>
+<a href="https://github.com/Fiyametarose/WordPress-QA-Testing">View case study</a>
+</article></div></div></main>
+<footer class="site-footer"><div class="wrap"><p>Fiyori Zemicheal Teklu</p><a href="https://github.com/Fiyametarose">GitHub · Fiyametarose</a></div></footer>
+</body>
+</html>
