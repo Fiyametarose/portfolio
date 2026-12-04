@@ -29,6 +29,10 @@
 <div class="actions"><a class="button" href="https://github.com/Fiyametarose/FarmSra-AI">View repository</a></div>
 <h2>Role and contributions</h2><p>I developed the Django prototype and integrated the crop-specific classifiers with cases, weather context, retrieval, and farmer-authorized consultation.</p>
 <h2>System architecture</h2><ol class="flow"><li>Farmer submits a crop-leaf image and creates a case.</li><li>Django routes supported crops to a MobileNetV2/Keras classifier using 224 × 224 RGB input.</li><li>Weather, case history, and retrieved evidence inform multilingual guidance and follow-up.</li><li>Farmers can authorize an expert consultation where appropriate.</li></ol>
+<figure class="crop-sample">
+  <img src="../../assets/farmsra-tomato.webp" width="328" height="206" alt="Ripe tomatoes growing on a vine" loading="lazy" decoding="async">
+  <figcaption>Tomato crop photo from the <a href="https://github.com/Fiyametarose/FarmSra-AI/blob/main/static/img/crop_tomato.jpg">FarmSra project assets</a>.</figcaption>
+</figure>
 <h2>Implementation and constraints</h2><p>Crop-specific classifiers and a case history keep model output connected to the context farmers and reviewers need. Classifier weights are distributed separately.</p>
 
 <h2>Method, evidence and limitations</h2><p>
