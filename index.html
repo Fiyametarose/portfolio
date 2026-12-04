@@ -18,45 +18,131 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": {"@type": "Person", "name": "Fiyori Zemicheal Teklu", "alternateName": ["Fiyori Zemicheal", "Fiyametarose"], "url": "https://fiyametarose.github.io/portfolio/", "sameAs": ["https://github.com/Fiyametarose"]}}</script>
 <link rel="icon" href="assets/favicon.png" type="image/png">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/home.css">
 
 </head>
-<body class="">
+<body class="portfolio-home">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap"><a class="brand" href="index.html">Fiyori Zemicheal Teklu</a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#work">Work</a><a href="index.html#research">Research</a><a href="index.html#about">About</a><a href="cv/index.html">CV</a><a href="index.html#contact">Contact</a></nav></div></header>
 <main id="main">
-<section class="wrap hero" aria-labelledby="intro">
-<div class="hero-copy"><p class="label">Software Engineering &amp; Applied AI</p>
-<h1 id="intro">Fiyori Zemicheal Teklu</h1><p class="headline">Building reliable software and exploring intelligent systems.</p>
-<p class="lead">I build web apps and APIs and study how machine learning can support agriculture, public health, and English–Amharic language technology.</p>
-<div class="actions"><a class="button" href="#work">Explore selected work</a><a href="https://github.com/Fiyametarose">GitHub</a><a href="cv/index.html">CV</a></div></div>
-<aside class="hero-note"><p class="label">Education</p><h2>BSc Software Engineering</h2><p>United States International University–Africa</p></aside></section>
-<section id="work" class="band"><div class="wrap">
-<div class="section-head"><h2>Selected work</h2></div>
-<article class="feature"><div><p class="label">Crop health · Research prototype</p><h3>FarmSra AI</h3><p class="lead">A crop-health workflow that connects leaf-image assessment with local context and follow-up.</p>
-<a class="button" href="work/farmsra-ai/index.html">Read the case study</a></div>
-<ol class="flow" aria-label="FarmSra workflow"><li>Leaf image and case intake</li><li>Crop-specific assessment</li><li>Weather and evidence-linked guidance</li><li>Follow-up and authorized consultation</li></ol></article>
-<div class="projects"><article class="tile"><img alt="MotherCare AI local prototype showing its synthetic-only warning and example form" class="project-preview" decoding="async" height="900" loading="lazy" src="assets/mothercare-interface.webp" width="842"/><p class="label">Maternal health · Synthetic research prototype</p><h3><a href="work/mothercare-ai/index.html">MotherCare AI</a></h3><p>A prototype for examining maternal vital-sign features and explaining generated risk tiers.</p></article><article class="tile"><p class="label">Software engineering · Collaborative · In development</p><h3><a href="work/rose-and-roots/index.html">Rose &amp; Roots Restaurant</a></h3><p>A restaurant management and self-ordering system built as a team project.</p></article><article class="tile"><p class="label">Public health · Surveillance prototype</p><h3><a href="work/sentinel/index.html">SENTINEL</a></h3><p>A county-oriented prototype connecting symptom classification, forecasting, and outbreak alerts.</p></article><article class="tile"><p class="label">Language technology · Experiment scaffold</p><h3><a href="work/english-amharic-nmt/index.html">English–Amharic NMT</a></h3><p>A reproducible scaffold for low-resource English-to-Amharic translation.</p></article></div></div></section>
-<section id="research" class="band"><div class="wrap columns"><div><h2>Research interests</h2><p class="lead">Applied machine learning for health and agriculture, low-resource machine translation, and transparent evaluation of decision-support systems.</p></div><article class="paper"><h3>FarmBuddy collaboration</h3><p class="acknowledgment">
-          My collaborative contribution was acknowledged in the ACM ICDA 2025
-          paper
-          <strong><a href="https://doi.org/10.1145/3772726.3772853">“Quantifying
-          Climate Change Effects on Crop Yield Using Machine Learning: A Case
-          Study with FarmBuddy”</a></strong>. This is acknowledgment credit,
-          not paper authorship. The
-          <a href="https://github.com/yanetniguse/agristreamlit">original
-          FarmBuddy repository</a> describes crop recommendations from soil and
-          environmental inputs. The related earlier
-          <a href="https://github.com/yanetniguse/AgriGenius_org">AgriGenius
-          implementation</a> belongs to the same collaboration; these are
-          related implementations, not separate independent projects. The
-          cited publication concerns climate-aware crop-yield prediction, a
-          separate task; its repository README describes OLS, Random Forest and
-          XGBoost, climate-feature engineering, and RMSE/MAE/R² evaluation. No
-          numerical yield result is claimed here.
-        </p><p>Crop recommendation is a classification task. Crop-yield prediction is regression. FarmSra addresses crop-disease image classification.</p></article></div></section>
-<section id="about" class="band"><div class="wrap columns"><div><h2>Experience</h2><p class="label">Internship · Zemen Bazar</p><h3>Voice Intent Assistant</h3><p>I built a voice interface connecting speech input, a Hugging Face intent classifier, local response mapping, and text-to-speech.</p><a href="https://github.com/Fiyametarose/Voice-Intent-Assistant">View the assistant repository</a></div><div class="paper"><h3>Project archive</h3><p>More software projects, applied ML experiments, and QA work, with repository links and evaluation notes.</p><a href="archive/index.html">Browse the project archive</a></div></div></section>
-<section class="band" aria-labelledby="expertise"><div class="wrap columns"><div><h2 id="expertise">Technical expertise</h2></div><dl><dt>Languages and frontend</dt><dd>Python, Java, SQL, HTML, CSS, JavaScript</dd><dt>Applications and data</dt><dd>Django, FastAPI, Spring Boot, JavaFX, PostgreSQL</dd><dt>Machine learning and evaluation</dt><dd>scikit-learn, XGBoost, SHAP, Keras, Hugging Face Transformers, pytest</dd></dl></div></section>
-<section id="contact" class="band"><div class="wrap"><h2>Contact</h2><p><a href="https://github.com/Fiyametarose">Find me on GitHub as Fiyametarose</a></p></div></section></main>
+  <section class="wrap introduction" aria-labelledby="intro">
+    <div class="intro-copy">
+      <p class="label">Software engineering · Applied AI</p>
+      <h1 id="intro">Fiyori Zemicheal Teklu</h1>
+      <p class="intro-summary">I build web apps, APIs, and machine learning prototypes.</p>
+      <p class="intro-detail">I study software engineering at USIU–Africa. My research explores responsible AI for agriculture and health, and English–Amharic language technology.</p>
+      <div class="intro-links">
+        <a class="button" href="#work">Explore the work</a>
+        <a href="cv/index.html">View CV</a>
+      </div>
+    </div>
+
+    <article class="capstone" aria-labelledby="capstone-title">
+      <p class="label">Capstone · Crop health</p>
+      <h2 id="capstone-title"><a href="work/farmsra-ai/index.html">FarmSra AI</a></h2>
+      <p>A Django prototype that brings crop-leaf assessment, local weather, and farmer-authorized follow-up into one workflow.</p>
+      <ol class="capstone-flow" aria-label="FarmSra system workflow">
+        <li><strong>Leaf image</strong><span>Case intake</span></li>
+        <li><strong>Crop assessment</strong><span>MobileNetV2</span></li>
+        <li><strong>Guidance</strong><span>Weather and retrieved evidence</span></li>
+      </ol>
+      <a class="capstone-link" href="work/farmsra-ai/index.html">Read the FarmSra case study <span aria-hidden="true">↗</span></a>
+    </article>
+  </section>
+
+  <section id="work" class="work-section" aria-labelledby="work-title">
+    <div class="wrap">
+      <header class="section-top">
+        <h2 id="work-title">Selected work</h2>
+        <a href="archive/index.html">All projects</a>
+      </header>
+      <div class="work-pair">
+        <article class="work-card">
+          <figure class="work-image restaurant-image">
+            <img src="assets/restaurant-overview.webp" width="1200" height="743" alt="Rose and Roots manager interface with restaurant and order summaries" loading="lazy" decoding="async">
+          </figure>
+          <div class="work-copy">
+            <p class="label">Software engineering · Team project</p>
+            <h3><a href="work/rose-and-roots/index.html">Rose &amp; Roots Restaurant</a></h3>
+            <p>A restaurant ordering and management system that connects JavaFX clients to Spring Boot APIs and PostgreSQL.</p>
+          </div>
+        </article>
+        <article class="work-card">
+          <figure class="work-image mothercare-image">
+            <img src="assets/mothercare-interface.webp" width="842" height="900" alt="MotherCare AI interface with a synthetic-only notice and maternal vital-sign fields" loading="lazy" decoding="async">
+          </figure>
+          <div class="work-copy">
+            <p class="label">Applied ML · Synthetic evaluation</p>
+            <h3><a href="work/mothercare-ai/index.html">MotherCare AI</a></h3>
+            <p>A maternal-vitals research prototype for exploring model explanations and risk tiers generated from synthetic data.</p>
+          </div>
+        </article>
+      </div>
+      <div class="work-index">
+        <article class="work-row">
+          <h3><a href="work/sentinel/index.html">SENTINEL</a></h3>
+          <p>A FastAPI surveillance prototype for symptom classification and forecasting. Predictive performance remains unverified.</p>
+        </article>
+        <article class="work-row">
+          <h3><a href="work/english-amharic-nmt/index.html">English–Amharic NMT</a></h3>
+          <p>A Marian translation experiment scaffold with attributed HornMT data and source-grouped evaluation.</p>
+        </article>
+        <article class="work-row">
+          <h3><a href="archive/index.html#shophub">ShopHub</a></h3>
+          <p>A Django academic marketplace with buyer and seller workflows, synthetic records, and Stripe test mode.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="research" class="research-section" aria-labelledby="research-title">
+    <div class="wrap editorial-columns">
+      <div>
+        <h2 id="research-title">Research</h2>
+        <p>My interests include model evaluation, explainability, low-resource translation, and responsible decision support.</p>
+      </div>
+      <article class="research-note">
+        <p class="label">ACM ICDA 2025 · Acknowledgment</p>
+        <h3>FarmBuddy collaboration</h3>
+        <p>My contribution to FarmBuddy was acknowledged in <a href="https://doi.org/10.1145/3772726.3772853">Quantifying Climate Change Effects on Crop Yield Using Machine Learning: A Case Study with FarmBuddy</a>.</p>
+        <details>
+          <summary>Research scope and related work</summary>
+          <p>The paper examines climate-aware crop-yield prediction using regression. The <a href="https://github.com/yanetniguse/agristreamlit">FarmBuddy repository</a> and related <a href="https://github.com/yanetniguse/AgriGenius_org">AgriGenius implementation</a> instead cover crop recommendation. FarmSra addresses a different task, crop-disease image classification.</p>
+        </details>
+      </article>
+    </div>
+  </section>
+
+  <section id="about" class="about-section" aria-labelledby="about-title">
+    <div class="wrap editorial-columns">
+      <div>
+        <h2 id="about-title">About</h2>
+        <p><strong>BSc Software Engineering</strong><br>United States International University–Africa</p>
+      </div>
+      <div>
+        <p class="label">Internship · Zemen Bazar</p>
+        <h3>Voice Intent Assistant</h3>
+        <p>I built a voice interface that connects speech input, Hugging Face intent classification, local response mapping, and text-to-speech.</p>
+        <p><a href="https://github.com/Fiyametarose/Voice-Intent-Assistant">View the assistant repository</a></p>
+        <details>
+          <summary>Technical expertise</summary>
+          <dl>
+            <dt>Languages and interfaces</dt><dd>Python, Java, SQL, HTML, CSS, JavaScript, JavaFX</dd>
+            <dt>Applications and data</dt><dd>Django, FastAPI, Spring Boot, PostgreSQL</dd>
+            <dt>Machine learning and testing</dt><dd>scikit-learn, XGBoost, SHAP, Keras, Hugging Face Transformers, pytest</dd>
+          </dl>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section" aria-labelledby="contact-title">
+    <div class="wrap section-top">
+      <h2 id="contact-title">Contact</h2>
+      <a href="https://github.com/Fiyametarose">GitHub · Fiyametarose</a>
+    </div>
+  </section>
+</main>
 <footer class="site-footer"><div class="wrap"><p>Fiyori Zemicheal Teklu</p><a href="https://github.com/Fiyametarose">GitHub · Fiyametarose</a></div></footer>
 </body>
 </html>
