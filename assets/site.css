@@ -1,12 +1,12 @@
 :root {
   color-scheme: light;
-  --canvas: #f8f7f4;
+  --canvas: #f5f7fb;
   --surface: #fff;
-  --ink: #152b32;
-  --accent: #176b5b;
-  --muted: #56656c;
-  --line: #e0e4e1;
-  --soft: #e7f0ea;
+  --ink: #101b30;
+  --accent: #2449b9;
+  --muted: #495870;
+  --line: #d8dfec;
+  --soft: #e9eef9;
   --heading: Manrope, "Segoe UI", system-ui, sans-serif;
   --body: Inter, "Segoe UI", system-ui, sans-serif;
   --mono: "IBM Plex Mono", Consolas, monospace;
@@ -19,7 +19,7 @@ img { display: block; max-width: 100%; height: auto; }
 .wrap { width: min(71rem, calc(100% - 3rem)); margin-inline: auto; }
 .skip { position: absolute; top: .5rem; left: .5rem; padding: .6rem; background: var(--surface); z-index: 2; transform: translateY(-200%); }
 .skip:focus { transform: none; }
-.site-header { border-bottom: 1px solid var(--line); }
+.site-header { background: var(--surface); border-bottom: 1px solid var(--line); }
 .site-header .wrap, .site-footer .wrap { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .75rem 2rem; padding-block: 1rem; }
 .brand { color: var(--ink); font-weight: 750; text-decoration: none; }
 nav { display: flex; flex-wrap: wrap; gap: .15rem 1.35rem; }
@@ -61,10 +61,10 @@ dl { margin: 0; }
 dt { font-weight: 700; }
 dd { margin: 0 0 .9rem; color: var(--muted); }
 .case { max-width: 52rem; padding-block: 3rem 5rem; }
-.case h1 { font-size: clamp(2.45rem, 6vw, 5rem); }
+.case h1 { font-size: clamp(2.4rem, 5vw, 4.2rem); letter-spacing: -.045em; }
 .case h2 { font-size: clamp(1.55rem, 3.2vw, 2.1rem); margin-top: 2.2rem; }
 .case figure { margin: 1.25rem 0; }
-.case figure img { border: 1px solid var(--line); }
+.case figure img { border: 1px solid var(--line); border-radius: 8px; }
 figcaption { color: var(--muted); margin-top: .5rem; }
 .case .model-results { display: flex; flex-wrap: wrap; gap: .75rem 1.75rem; margin-bottom: 1rem; }
 .case ul, .case ol { padding-inline-start: 1.35rem; }
